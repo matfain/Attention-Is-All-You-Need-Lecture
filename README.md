@@ -17,6 +17,8 @@ Most slides are built up step by step, and the main mechanisms are interactive: 
 
 The slide-by-slide content, with notes on the harder slides, is in [`docs/lecture-content.md`](docs/lecture-content.md).
 
+The follow-up talk, on how the Transformer spread to other fields: [Anything Can Be a Token](https://github.com/matfain/Anything-Can-Be-a-Token).
+
 ## Interactive slides
 
 <table>
